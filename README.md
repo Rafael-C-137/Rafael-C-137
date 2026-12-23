@@ -14,6 +14,7 @@ Agora estou construindo a outra metade — código publicado, documentado e no a
 - Git e GitHub no fluxo diário
 
 ## Projetos em destaque
+- **AplicacaoRastreamentoLaravel0.0** — API REST em Laravel com painel Filament, testes automatizados e Docker para rastreamento de fretes: https://github.com/Rafael-C-137/AplicacaoRastreamentoLaravel0.0
 - **grupoBonassoli** — site institucional publicado: https://grupo-bonassoli.vercel.app
 - **explorer-lab-01** — projeto front-end com demo no ar: https://explorer-lab-01-rose.vercel.app
 - **GeradorSenha** — utilitário web publicado: https://gerador-senha-iota-vert.vercel.app
