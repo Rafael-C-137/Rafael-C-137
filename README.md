@@ -1,15 +1,16 @@
 # Rafael Almeida
 
-Analista de Suporte N2 (ERP, monitoramento e cloud) em transição planejada
-para desenvolvimento web, com foco em **PHP e Laravel**.
+Analista de Suporte N2 (ERP, monitoramento e cloud) e desenvolvedor web
+com foco em **PHP e Laravel**.
 Cursando Sistemas para Internet · Ponta Grossa - PR
 
 Trago do suporte o que muita gente aprende tarde: diagnóstico de problema
 real, leitura de log, regra de negócio e o custo de manter sistema no ar.
-Agora estou construindo a outra metade — código publicado, documentado e no ar.
+Essa experiência orienta meu trabalho de desenvolvimento: código publicado, documentado e no ar.
 
 ## Foco atual
-- PHP e Laravel (base da minha transição, com projeto público em construção)
+- Suporte N2 e sistemas ERP, com monitoramento e cloud
+- PHP e Laravel — projeto público de API REST com painel Filament, testes automatizados e Docker
 - HTML, CSS e JavaScript
 - Git e GitHub no fluxo diário
 
